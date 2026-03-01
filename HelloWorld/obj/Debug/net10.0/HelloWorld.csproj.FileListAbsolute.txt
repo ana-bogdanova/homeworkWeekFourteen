@@ -1,0 +1,14 @@
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.deps.json
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.runtimeconfig.json
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.pdb
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfo.cs
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/obj/Debug/net10.0/refint/HelloWorld.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.pdb
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.genruntimeconfig.cache
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/HelloWorld/obj/Debug/net10.0/ref/HelloWorld.dll

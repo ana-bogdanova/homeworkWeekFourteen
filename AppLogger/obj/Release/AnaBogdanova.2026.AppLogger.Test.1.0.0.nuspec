@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>AnaBogdanova.2026.AppLogger.Test</id>
+    <version>1.0.0</version>
+    <authors>Ana Bogdanova</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/bin/Release/net6.0/AppLogger.dll" target="lib/net6.0/AppLogger.dll" />
+  </files>
+</package>

@@ -1,0 +1,17 @@
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/bin/Debug/net10.0/Nuget.Quickstart
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/bin/Debug/net10.0/Nuget.Quickstart.deps.json
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/bin/Debug/net10.0/Nuget.Quickstart.runtimeconfig.json
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/bin/Debug/net10.0/Nuget.Quickstart.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/bin/Debug/net10.0/Nuget.Quickstart.pdb
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/Nuget.Quickstart.csproj.AssemblyReference.cache
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/Nuget.Quickstart.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/Nuget.Quickstart.AssemblyInfoInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/Nuget.Quickstart.AssemblyInfo.cs
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/Nuget.Quickstart.csproj.CoreCompileInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/Nuget.Qu.F21E4CAF.Up2Date
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/Nuget.Quickstart.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/refint/Nuget.Quickstart.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/Nuget.Quickstart.pdb
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/Nuget.Quickstart.genruntimeconfig.cache
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/Nuget.Quickstart/obj/Debug/net10.0/ref/Nuget.Quickstart.dll

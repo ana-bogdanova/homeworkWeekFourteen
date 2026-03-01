@@ -1,0 +1,11 @@
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/bin/Release/net6.0/AppLogger.deps.json
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/bin/Release/net6.0/AppLogger.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/bin/Release/net6.0/AppLogger.pdb
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/obj/Release/net6.0/AppLogger.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/obj/Release/net6.0/AppLogger.AssemblyInfoInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/obj/Release/net6.0/AppLogger.AssemblyInfo.cs
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/obj/Release/net6.0/AppLogger.csproj.CoreCompileInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/obj/Release/net6.0/AppLogger.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/obj/Release/net6.0/refint/AppLogger.dll
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/obj/Release/net6.0/AppLogger.pdb
+/Users/anabogdanova/Desktop/CodeYou/HelloWorld/AppLogger/obj/Release/net6.0/ref/AppLogger.dll
